@@ -11,4 +11,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: rokde/github-repository-defaults/.github/workflows/dependabot-auto-merge.yml@f630e0129151f6b151f733733f9d780e951f1563
+    uses: rokde/github-repository-defaults/.github/workflows/dependabot-auto-merge.yml@5e492c4d38b2818cca5f11efdbe61c630e8756cb # v1.0.0
