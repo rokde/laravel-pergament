@@ -1,20 +1,39 @@
 version: 2
 updates:
-
-  - package-ecosystem: "github-actions"
-    directory: "/"
+  - package-ecosystem: github-actions
+    directory: /
     schedule:
-      interval: "weekly"
+      interval: weekly
+    labels:
+      - dependencies
     cooldown:
-      default-days: 5
+      default-days: 3
     groups:
       github-actions:
         patterns:
           - '*'
-
-  - package-ecosystem: "composer"
-    directory: "/"
+  - package-ecosystem: composer
+    directories:
+      - /
     schedule:
-      interval: "weekly"
+      interval: weekly
     labels:
-      - "dependencies"
+      - dependencies
+    cooldown:
+      default-days: 3
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+    cooldown:
+      default-days: 3
+    groups:
+      vite:
+        patterns:
+          - vite
+          - '@vitejs/*'
+          - laravel-vite-plugin
+          - '@tailwindcss/vite'
+          - vitest
